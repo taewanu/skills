@@ -6,7 +6,7 @@ Skills live under `skills/<bucket>/<skill-name>/`:
 - `in-progress/`: drafts not yet ready to ship
 - `deprecated/`: no longer used
 
-`.claude-plugin/marketplace.json` defines two plugins, each listing its skills in its own `skills` array; there is no `plugin.json`, because a root manifest would merge both entries into one plugin. Each entry sets `"strict": false`: claude.ai rejects an entry without a `plugin.json` unless it does, though the CLI accepts it.
+`.claude-plugin/marketplace.json` defines three plugins. `tw` and `tw-wip` share the repo root and list their skills in their own `skills` arrays; there is no root `plugin.json`, because it would merge both entries into one plugin. `dambaek` is a standalone plugin with hooks, in `plugins/dambaek/` with its own `plugin.json`. Each entry sets `"strict": false`: claude.ai rejects an entry without a `plugin.json` unless it does, though the CLI accepts it.
 
 - `tw` ships exactly the promoted set: every skill in `engineering/` and `productivity/`, each also referenced in the top-level `README.md`.
 - `tw-wip` ships every skill in `in-progress/`, so drafts reach cloud sessions and claude.ai without being promoted. The README lists each one, linked to its `SKILL.md`, in the collapsed Drafts section.

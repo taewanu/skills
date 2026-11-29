@@ -11,7 +11,7 @@ description: >-
 
 # Create Obsidian note
 
-**Read `references/vault-map.md` before touching anything.** It is this skill's configuration: the vault path and how to access it, the folder table, the filename and date conventions, and which categories are tracked. Everything below is written against a generic kepano vault and resolves its concrete values from that file.
+**Read `references/vault-map.local.md` before touching anything.** It is this skill's configuration, gitignored so local paths never reach the repo; if it is missing, copy the template `references/vault-map.md` to that name and ask the user for each value. It holds the vault path and how to access it, the folder table, the filename and date conventions, and which categories are tracked. Everything below is written against a generic kepano vault and resolves its concrete values from that file.
 
 A kepano-style vault's structure is not obvious, and getting it wrong produces broken links, or notes that never surface in the right view.
 
@@ -29,11 +29,11 @@ So ask: **did the user author this idea, or does it exist independently in the w
 
 ## What kind of capture is this
 
-**A quick thought, today's work, a dated entry.** One note in `Notes/`, named by the timestamp-plus-title convention in `references/vault-map.md`. A bare timestamp is unfindable later.
+**A quick thought, today's work, a dated entry.** One note in `Notes/`, named by the timestamp-plus-title convention in `references/vault-map.local.md`. A bare timestamp is unfindable later.
 
-**A reusable concept in a tracked collection** (a software design concept, an interview-prep item). This is the high-value case. It becomes a `References/` note linked into a Category so it accumulates and appears in that Category's Base. Read `references/bases-and-categories.md` for the frontmatter, the standard-term convention, and how to build a new category.
+**A reusable concept in a tracked collection** (a software design concept, a book). This is the high-value case. It becomes a `References/` note linked into a Category so it accumulates and appears in that Category's Base. Read `references/bases-and-categories.md` for the frontmatter, the standard-term convention, and how to build a new category.
 
-**Several concepts from one session.** Write the dated session log in `Notes/`, then split each *reusable* concept into its own `References/` note linked to a category. Have the session note embed the category Base's newest-first view (`![[<category>.base#<that view>]]`, named in `references/vault-map.md`) so it reads in one place. Do not paste concept bodies into the session note; the Base embed keeps it to a screen instead of ballooning the note.
+**Several concepts from one session.** Write the dated session log in `Notes/`, then split each *reusable* concept into its own `References/` note linked to a category. Have the session note embed the category Base's newest-first view (`![[<category>.base#<that view>]]`, named in `references/vault-map.local.md`) so it reads in one place. Do not paste concept bodies into the session note; the Base embed keeps it to a screen instead of ballooning the note.
 
 ## Conventions that keep the vault coherent
 

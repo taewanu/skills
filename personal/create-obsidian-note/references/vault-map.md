@@ -1,22 +1,22 @@
 # Vault map
 
-This is the skill's configuration file: everything specific to one install lives here, and the rest of the skill is written against a generic kepano-style vault. Pointing the skill at a different vault means rewriting this file only. The conventions the skill enforces (folder roles, filenames, Bases, categories) are the same either way.
+This is the template for the skill's configuration. Copy it to `vault-map.local.md` in this folder and fill in your values; that copy is gitignored, so local paths stay on your machine. Everything specific to one install lives there, and the rest of the skill is written against a generic kepano-style vault. Pointing the skill at a different vault means rewriting the local copy only. The conventions the skill enforces (folder roles, filenames, Bases, categories) are the same either way.
 
 ## Path and access
 
-The active vault is **`wanu-obsidian-main`**, an iCloud-synced folder:
+The active vault is **`<vault name>`**, at:
 
 ```
-/Users/wanu/Library/Mobile Documents/iCloud~md~obsidian/Documents/wanu-obsidian-main
+<absolute path to the vault>
 ```
 
-Always quote the path. It contains spaces, and `iCloud~md~obsidian` encodes the bundle id `md.obsidian` in iCloud's container scheme. To confirm the current path rather than trusting this file, read the vault registry at `/Users/wanu/Library/Application Support/obsidian/obsidian.json`.
+Always quote the path if it contains spaces. To confirm the current path rather than trusting the local copy, read Obsidian's vault registry (`obsidian.json` in Obsidian's application support folder).
 
-Two sibling vaults share that Documents folder: `kepano-obsidian-main` (the upstream fork source, a useful reference for conventions) and `journal-vault`. Do not write to either.
+Name any sibling vaults the skill must not write to: `<other vault names>`.
 
 ### macOS Full Disk Access
 
-The iCloud path is gated by macOS TCC. If reads fail with `Operation not permitted` even with the sandbox disabled, the host terminal app (whichever app runs the session, such as Warp, iTerm, or VS Code) needs Full Disk Access under System Settings, Privacy & Security, Full Disk Access, followed by a full quit and relaunch of that app. TCC judges by the top-level app bundle, not the `claude` binary, and grants are per-app. This is one-time setup; once done, reads just work.
+An iCloud-synced vault path is gated by macOS TCC. If reads fail with `Operation not permitted` even with the sandbox disabled, the host terminal app (whichever app runs the session, such as Warp, iTerm, or VS Code) needs Full Disk Access under System Settings, Privacy & Security, Full Disk Access, followed by a full quit and relaunch of that app. TCC judges by the top-level app bundle, not the `claude` binary, and grants are per-app. This is one-time setup; once done, reads just work.
 
 ## Folders
 
@@ -26,7 +26,7 @@ kepano-style layout. The role matters, not the exact location: `Notes/` and `Cat
 | --- | --- | --- |
 | `Notes/` | Things the user wrote: journal, essays, project logs, evergreen notes, dated captures | In the root means "I wrote it, or it relates to me" |
 | `References/` | Things outside the user: books, movies, people, places, standard concepts and terms | Named by the title itself (`Book title.md`) |
-| `Categories/` | Hub notes only: `tags: [categories]` plus a single Base embed, no prose | One per collection (Books, Movies, 소프트웨어 설계 개념, 면접 준비) |
+| `Categories/` | Hub notes only: `tags: [categories]` plus a single Base embed, no prose | One per collection (for example Books, Movies) |
 | `Clippings/` | Things other people wrote | Not authored by the user |
 | `Daily/` | `YYYY-MM-DD.md` link targets, usually empty-bodied | Admin, hidden from nav |
 | `Templates/` | Note templates, and `Templates/Bases/*.base` where Base definitions live | Admin |
@@ -34,8 +34,8 @@ kepano-style layout. The role matters, not the exact location: `Notes/` and `Cat
 
 ## Filenames
 
-- **Quick capture or dated note:** `YYYY-MM-DD HHmm` plus a title. The unique-note hotkey creates the timestamp prefix; append a descriptive title so it stays findable. Example: `2026-07-20 1203 Sounds Abroad 학습 로그`.
-- **Reference or concept note:** the term itself, e.g. `N+1 problem.md`, `CARL 프레임워크.md`.
+- **Quick capture or dated note:** `YYYY-MM-DD HHmm` plus a title. The unique-note hotkey creates the timestamp prefix; append a descriptive title so it stays findable. Example: `2026-07-20 1203 Project learning log`.
+- **Reference or concept note:** the term itself, e.g. `N+1 problem.md`, `Idempotency.md`.
 - Dates everywhere are `YYYY-MM-DD`.
 
 ## Renames
@@ -46,10 +46,9 @@ Obsidian updates backlinks on rename only when the rename happens inside the app
 
 These work as accumulating knowledge bases with a `confidence` study-tracker. A concept note names one of them in `categories` and one of its sub-types in `type`. To add to them or build a new one, see `bases-and-categories.md`.
 
-- **소프트웨어 설계 개념:** software design concepts (failure handling, data pipelines, transport and loading, observability, decision-making). Standard industry terms plus concepts learned on the job. Sub-types include 핵심 개념, 핵심 기술, 장애 처리, 데이터 파이프라인.
-- **면접 준비:** interview prep (frameworks like RADIO and CARL, evaluation rubrics, question themes, pitfalls), sourced from hellointerview and greatfrontend.
+- **`<category name>`:** `<what it collects>`. Sub-types include `<sub-type>`, `<sub-type>`.
 
-Study happens in Korean, interviews in English: concept notes are titled with the standard English term and carry the Korean name in `aliases`. `source: 실무` marks a concept learned on the job rather than from a site.
+`<Language convention: for example, concept notes are titled with the standard English term and carry the other-language name in aliases. Name the source value that marks a concept learned on the job.>`
 
 ## Base house style
 

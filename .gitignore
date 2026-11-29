@@ -12,3 +12,6 @@ HANDOFF-*.md
 .vscode/
 .idea/
 *.swp
+
+# Per-install skill configuration with local paths; each skill commits a template next to it
+skills/*/*/references/*.local.md

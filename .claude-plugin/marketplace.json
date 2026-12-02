@@ -8,6 +8,7 @@
     {
       "name": "tw",
       "source": "./",
+      "strict": false,
       "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews and visual decision pages.",
       "author": {
         "name": "Taewan Lim",
@@ -31,6 +32,7 @@
     {
       "name": "tw-wip",
       "source": "./",
+      "strict": false,
       "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering reframing, economic trade-offs, assumption checks and writing clarity. Expect breaking changes.",
       "author": {
         "name": "Taewan Lim",

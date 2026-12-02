@@ -8,7 +8,7 @@
     {
       "name": "tw",
       "source": "./",
-      "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews, visual decision pages, a usage-gauge statusline, and work-session tracking.",
+      "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews and visual decision pages.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"
@@ -21,20 +21,17 @@
         "skills",
         "html",
         "ux-review",
-        "time-tracking",
         "productivity"
       ],
       "skills": [
         "./skills/engineering/step-back-as-user",
-        "./skills/productivity/statusline",
-        "./skills/productivity/time-tracking",
         "./skills/productivity/visual-ui-compare"
       ]
     },
     {
       "name": "tw-wip",
       "source": "./",
-      "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering writing checks, perspective shifts, visual explainers and code-review pages. Expect breaking changes.",
+      "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering reframing, economic trade-offs, assumption checks and writing clarity. Expect breaking changes.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"
@@ -52,13 +49,7 @@
         "./skills/in-progress/economics-first",
         "./skills/in-progress/edge-case-challenger",
         "./skills/in-progress/nlq",
-        "./skills/in-progress/rebuild-mental-model",
-        "./skills/in-progress/recall-learnings",
-        "./skills/in-progress/sketch-to-diagram",
-        "./skills/in-progress/step-back-as-maintainer",
-        "./skills/in-progress/visual-code-lecture",
-        "./skills/in-progress/visual-code-review",
-        "./skills/in-progress/visual-explainer"
+        "./skills/in-progress/rebuild-mental-model"
       ]
     }
   ]

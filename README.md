@@ -23,7 +23,7 @@ Skills are called with the plugin prefix, such as `/tw:nlq`.
 
 **Updates are off by default.** In Claude Code, run `/plugin`, open **Marketplaces**, select `taewanu`, and turn on auto-update. On claude.ai, turn on **Sync automatically** for the marketplace, or select **Check for updates**.
 
-**To edit the skills:** clone the repo and run `scripts/link-skills.sh`. It symlinks every skill into `~/.claude/skills` and `~/.agents/skills`, so edits are live immediately.
+**To edit the skills:** clone the repo and run `scripts/link-skills.sh`. It links every skill into `~/.agents/skills` for Codex and other harnesses, but only `personal/` into `~/.claude/skills`, since Claude Code gets the rest from `tw` and `tw-wip`.
 
 ## Get started
 

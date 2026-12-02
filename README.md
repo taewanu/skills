@@ -58,4 +58,4 @@ General workflow tools, not code-specific.
 
 Standalone plugins in the same marketplace, installed separately.
 
-* **[dambaek](plugins/dambaek/README.md)**: Strips filler from Claude Code's Korean replies: conclusion first, no ritual politeness, easy-to-reverse decisions taken by default, and any needed input asked as AskUserQuestion choices instead of open questions. Install with `/plugin install dambaek@taewanu`; its hooks run only in Claude Code, not in claude.ai chat.
+* **[dambaek](plugins/dambaek/README.md)** (담백, plain): The best taste is plain. Strips filler from Claude Code's Korean replies: conclusion first, no ritual politeness, easy-to-reverse decisions taken by default, and questions only when needed, as choices to pick from. Install with `/plugin install dambaek@taewanu`. In claude.ai chat it never turns on by itself, because chat ignores plugin hooks.

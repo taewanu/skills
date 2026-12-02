@@ -1,5 +1,7 @@
 {
   "name": "dambaek",
-  "description": "담백 모드: 大味必淡. 응답에서 기름기를 걷어낸다: 의례어 없는 결론 선행 한국어, 되돌리기 쉬운 결정은 기본값 진행, 입력이 필요하면 AskUserQuestion 선택지.",
-  "author": { "name": "Taewan Lim" }
+  "description": "담백 모드: 결론부터 말하고 의례어를 걷어낸 한국어 응답. 되돌리기 쉬운 결정은 기본값으로 진행하고, 꼭 물어야 할 때만 고르기만 하면 되는 선택지로 묻는다.",
+  "author": {
+    "name": "Taewan Lim"
+  }
 }

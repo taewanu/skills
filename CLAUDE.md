@@ -8,8 +8,8 @@ Skills live under `skills/<bucket>/<skill-name>/`:
 
 `.claude-plugin/marketplace.json` defines two plugins, each listing its skills in its own `skills` array; there is no `plugin.json`, because a root manifest would merge both entries into one plugin.
 
-- `taewan-skills` ships exactly the promoted set: every skill in `engineering/` and `productivity/`, each also referenced in the top-level `README.md`.
-- `taewan-skills-wip` ships every skill in `in-progress/`, so drafts reach cloud sessions and claude.ai without being promoted. The README does not list them.
+- `tw` ships exactly the promoted set: every skill in `engineering/` and `productivity/`, each also referenced in the top-level `README.md`.
+- `tw-wip` ships every skill in `in-progress/`, so drafts reach cloud sessions and claude.ai without being promoted. The README does not list them.
 
 Skills in `personal/` and `deprecated/` appear in neither plugin: personal skills depend on paths that exist only on one machine.
 

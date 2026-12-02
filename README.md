@@ -8,10 +8,10 @@ As a Claude Code plugin, inside Claude Code:
 
 ```
 /plugin marketplace add taewanu/skills
-/plugin install taewan-skills@taewanu
+/plugin install tw@taewanu
 ```
 
-The plugin ships the Engineering and Productivity skills below and follows `main`, so every push reaches installed users. Drafts still being tried out ship separately as `taewan-skills-wip@taewanu` and may change without notice.
+The plugin ships the Engineering and Productivity skills below and follows `main`, so every push reaches installed users. Drafts still being tried out ship separately as `tw-wip@taewanu` and may change without notice.
 
 To work on the skills instead, clone the repo and run `scripts/link-skills.sh`. It symlinks every skill (including `in-progress/`) into `~/.claude/skills` and `~/.agents/skills`, so an edit here is live immediately and `git pull` is the whole update story.
 

@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "taewan-skills",
+      "name": "tw",
       "source": "./",
-      "description": "Personal Claude Code skills for freelance and product engineering work, visual decision pages, perspective-shifting reviews, and work-session tracking.",
+      "description": "Taewan Lim's skills for product engineering work: visual decision pages, perspective-shifting reviews, a usage-gauge statusline, and work-session tracking.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"
@@ -32,9 +32,9 @@
       ]
     },
     {
-      "name": "taewan-skills-wip",
+      "name": "tw-wip",
       "source": "./",
-      "description": "Draft skills still being tried out before promotion: writing checks, perspective shifts, visual explainers and code-review pages. Expect breaking changes.",
+      "description": "Taewan Lim's draft skills, still being tried out before they move into tw: writing checks, perspective shifts, visual explainers and code-review pages. Expect breaking changes.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"

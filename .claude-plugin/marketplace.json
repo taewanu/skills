@@ -6,15 +6,59 @@
   },
   "plugins": [
     {
-      "name": "taewanu-skills",
+      "name": "taewan-skills",
       "source": "./",
       "description": "Personal Claude Code skills for freelance and product engineering work, visual decision pages, perspective-shifting reviews, and work-session tracking.",
+      "author": {
+        "name": "Taewan Lim",
+        "url": "https://twlim.dev"
+      },
+      "homepage": "https://github.com/taewanu/skills",
+      "repository": "https://github.com/taewanu/skills",
+      "license": "MIT",
       "category": "productivity",
       "keywords": [
         "skills",
         "html",
         "ux-review",
-        "time-tracking"
+        "time-tracking",
+        "productivity"
+      ],
+      "skills": [
+        "./skills/engineering/step-back-as-user",
+        "./skills/productivity/statusline",
+        "./skills/productivity/time-tracking",
+        "./skills/productivity/visual-ui-compare"
+      ]
+    },
+    {
+      "name": "taewan-skills-wip",
+      "source": "./",
+      "description": "Draft skills still being tried out before promotion: writing checks, perspective shifts, visual explainers and code-review pages. Expect breaking changes.",
+      "author": {
+        "name": "Taewan Lim",
+        "url": "https://twlim.dev"
+      },
+      "homepage": "https://github.com/taewanu/skills",
+      "repository": "https://github.com/taewanu/skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "skills",
+        "drafts"
+      ],
+      "skills": [
+        "./skills/in-progress/break-the-frame",
+        "./skills/in-progress/economics-first",
+        "./skills/in-progress/edge-case-challenger",
+        "./skills/in-progress/nlq",
+        "./skills/in-progress/rebuild-mental-model",
+        "./skills/in-progress/recall-learnings",
+        "./skills/in-progress/sketch-to-diagram",
+        "./skills/in-progress/step-back-as-maintainer",
+        "./skills/in-progress/visual-code-lecture",
+        "./skills/in-progress/visual-code-review",
+        "./skills/in-progress/visual-explainer"
       ]
     }
   ]

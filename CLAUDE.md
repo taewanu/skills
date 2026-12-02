@@ -6,13 +6,18 @@ Skills live under `skills/<bucket>/<skill-name>/`:
 - `in-progress/`: drafts not yet ready to ship
 - `deprecated/`: no longer used
 
-Every skill in `engineering/` and `productivity/` must have a reference in the top-level `README.md` and an entry in `.claude-plugin/plugin.json`'s `skills` array; the plugin ships exactly that promoted set. Skills in `personal/`, `in-progress/`, and `deprecated/` appear in neither.
+`.claude-plugin/marketplace.json` defines two plugins, each listing its skills in its own `skills` array; there is no `plugin.json`, because a root manifest would merge both entries into one plugin.
+
+- `taewan-skills` ships exactly the promoted set: every skill in `engineering/` and `productivity/`, each also referenced in the top-level `README.md`.
+- `taewan-skills-wip` ships every skill in `in-progress/`, so drafts reach cloud sessions and claude.ai without being promoted. The README does not list them.
+
+Skills in `personal/` and `deprecated/` appear in neither plugin: personal skills depend on paths that exist only on one machine.
 
 A `personal/` skill is one whose value depends on knowing a specific person's setup, so generalizing it away would stop it working. Keep the mechanics generic anyway and isolate the concrete values (paths, names, per-install configuration) in a single reference file the skill reads, so pointing it at a different setup means rewriting that one file.
 
 Each skill entry in the top-level `README.md` must link the skill name to its `SKILL.md`.
 
-`plugin.json` deliberately carries no `version`, so Claude Code versions the plugin by commit SHA and installed users get every push. `claude plugin validate .` warns about the missing field; that warning is the intended state. Adding a version would mean no user sees a change until the field is bumped by hand.
+The plugin entries deliberately carry no `version`, so Claude Code versions each plugin by commit SHA and installed users get every push. Adding a version would mean no user sees a change until the field is bumped by hand.
 
 A skill's `description` is the only part loaded into context every turn, and it is truncated at 1,536 characters. Keep it under ~700: enough for the trigger phrases (Korean and English) that drive auto-invocation, with the mechanics and rationale in the body instead.
 

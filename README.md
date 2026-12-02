@@ -4,7 +4,7 @@ Personal Claude Code skills I use for freelance and product engineering work.
 
 ## Install
 
-As a Claude Code plugin, inside Claude Code:
+As a Claude Code plugin named `tw`, for the third way: not getting trapped in black and white. Inside Claude Code:
 
 ```
 /plugin marketplace add taewanu/skills

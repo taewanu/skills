@@ -8,7 +8,7 @@
     {
       "name": "tw",
       "source": "./",
-      "description": "Taewan Lim's skills for product engineering work: visual decision pages, perspective-shifting reviews, a usage-gauge statusline, and work-session tracking.",
+      "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews, visual decision pages, a usage-gauge statusline, and work-session tracking.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"
@@ -34,7 +34,7 @@
     {
       "name": "tw-wip",
       "source": "./",
-      "description": "Taewan Lim's draft skills, still being tried out before they move into tw: writing checks, perspective shifts, visual explainers and code-review pages. Expect breaking changes.",
+      "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering writing checks, perspective shifts, visual explainers and code-review pages. Expect breaking changes.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"

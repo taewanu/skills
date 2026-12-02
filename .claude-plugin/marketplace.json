@@ -31,7 +31,7 @@
     {
       "name": "tw-wip",
       "source": "./",
-      "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering writing checks, perspective shifts, visual explainers and code-review pages. Expect breaking changes.",
+      "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering reframing, economic trade-offs, assumption checks and writing clarity. Expect breaking changes.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"
@@ -49,13 +49,7 @@
         "./skills/in-progress/economics-first",
         "./skills/in-progress/edge-case-challenger",
         "./skills/in-progress/nlq",
-        "./skills/in-progress/rebuild-mental-model",
-        "./skills/in-progress/recall-learnings",
-        "./skills/in-progress/sketch-to-diagram",
-        "./skills/in-progress/step-back-as-maintainer",
-        "./skills/in-progress/visual-code-lecture",
-        "./skills/in-progress/visual-code-review",
-        "./skills/in-progress/visual-explainer"
+        "./skills/in-progress/rebuild-mental-model"
       ]
     }
   ]

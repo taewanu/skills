@@ -57,7 +57,7 @@
     {
       "name": "dambaek",
       "source": "./plugins/dambaek",
-      "description": "담백 모드: 결론부터 말하고 의례어를 걷어낸 한국어 응답. 되돌리기 쉬운 결정은 기본값으로 진행하고, 꼭 물어야 할 때만 고르기만 하면 되는 선택지로 묻는다.",
+      "description": "담백 모드: 大味必淡. 기름기 없는 응답, 클릭으로 끝나는 선택.",
       "category": "productivity"
     }
   ]

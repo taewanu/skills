@@ -1,19 +1,33 @@
 # Skills
 
-Personal Claude Code skills I use for freelance and product engineering work.
+Where there's a will, there's a third way.
+
+When the options look limited, it's easy to settle. A third way rarely shows up on its own. It takes the effort to look again, and the belief that one exists. Believe in one, and you can create it.
+
+These are the Claude Code skills I use for that effort: to step back, reframe, and see from different points of view. They ship as one plugin, `tw`, short for *third way*.
 
 ## Install
 
-As a Claude Code plugin named `tw`, for the third way: not getting trapped in black and white. Inside Claude Code:
+**Claude Code:**
 
 ```
 /plugin marketplace add taewanu/skills
 /plugin install tw@taewanu
 ```
 
-The plugin ships the Engineering and Productivity skills below and follows `main`, so every push reaches installed users. Drafts still being tried out ship separately as `tw-wip@taewanu` and may change without notice.
+**claude.ai** (also covers cloud sessions): add `taewanu/skills` at `claude.ai/customize/plugins`, then enable `tw`.
 
-To work on the skills instead, clone the repo and run `scripts/link-skills.sh`. It symlinks every skill (including `in-progress/`) into `~/.claude/skills` and `~/.agents/skills`, so an edit here is live immediately and `git pull` is the whole update story.
+For drafts, install `tw-wip` the same way; they may change without notice.
+
+Skills are called with the plugin prefix, such as `/tw:nlq`.
+
+**Updates are off by default.** In Claude Code, run `/plugin`, open **Marketplaces**, select `taewanu`, and turn on auto-update. On claude.ai, turn on **Sync automatically** for the marketplace, or select **Check for updates**.
+
+**To edit the skills:** clone the repo and run `scripts/link-skills.sh`. It symlinks every skill into `~/.claude/skills` and `~/.agents/skills`, so edits are live immediately.
+
+## Get started
+
+Run `/tw:step-back-as-user` on a flow you're stuck on. It walks the moment as your user and shows where they stall.
 
 ## Engineering
 
@@ -25,6 +39,4 @@ Skills for code and product work.
 
 General workflow tools, not code-specific.
 
-* **[statusline](skills/productivity/statusline/SKILL.md)**: A zoned-gauge Claude Code statusline: model name, context tokens, and 5-hour and weekly usage as instrument-style bars with reset countdowns, including the per-model weekly limit that statusline stdin does not provide.
-* **[time-tracking](skills/productivity/time-tracking/SKILL.md)**: Track work sessions inside Claude Code. Auto-captured start/end time and project, one prompt for category split and shipped notes, appended as plain markdown for retrospective analysis or client invoicing.
 * **[visual-ui-compare](skills/productivity/visual-ui-compare/SKILL.md)**: Turn a visual decision into a self-contained HTML page and open it in the browser: a side-by-side grid of variants with identical content, or a live preview with sliders when the choice is motion or a continuous range. Decide by eye, then patch the pick back into the code. Reach for it instead of an AskUserQuestion with 2+ visual options.

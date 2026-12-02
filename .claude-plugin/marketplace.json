@@ -8,7 +8,7 @@
     {
       "name": "tw",
       "source": "./",
-      "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews, visual decision pages, a usage-gauge statusline, and work-session tracking.",
+      "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews and visual decision pages.",
       "author": {
         "name": "Taewan Lim",
         "url": "https://twlim.dev"
@@ -21,13 +21,10 @@
         "skills",
         "html",
         "ux-review",
-        "time-tracking",
         "productivity"
       ],
       "skills": [
         "./skills/engineering/step-back-as-user",
-        "./skills/productivity/statusline",
-        "./skills/productivity/time-tracking",
         "./skills/productivity/visual-ui-compare"
       ]
     },

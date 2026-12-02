@@ -17,7 +17,7 @@ A `personal/` skill is one whose value depends on knowing a specific person's se
 
 Each skill entry in the top-level `README.md` must link the skill name to its `SKILL.md`.
 
-The plugin entries deliberately carry no `version`, so Claude Code versions each plugin by commit SHA and installed users get every push. Adding a version would mean no user sees a change until the field is bumped by hand.
+The plugin entries deliberately carry no `version`, so Claude Code versions each plugin by commit SHA and any update fetches the latest push. Adding a version would mean an update finds nothing new until the field is bumped by hand. Updates themselves are off by default for third-party marketplaces, so the README tells users how to turn them on.
 
 A skill's `description` is the only part loaded into context every turn, and it is truncated at 1,536 characters. Keep it under ~700: enough for the trigger phrases (Korean and English) that drive auto-invocation, with the mechanics and rationale in the body instead.
 

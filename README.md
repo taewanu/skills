@@ -33,24 +33,24 @@ Run `/tw:step-back-as-user` on a flow you're stuck on. It walks the moment as yo
 
 Skills for code and product work.
 
-* **[step-back-as-user](skills/engineering/step-back-as-user/SKILL.md)**: Step out of the solution frame and re-enter from the user's side. Two modes: **friction** (become the user, find where they stall) and **reference** (study how 2–3 peers solve the same moment and the tradeoffs they took). Stops before redesigning.
+* **[step-back-as-user](plugins/tw/skills/step-back-as-user/SKILL.md)**: Step out of the solution frame and re-enter from the user's side. Two modes: **friction** (become the user, find where they stall) and **reference** (study how 2–3 peers solve the same moment and the tradeoffs they took). Stops before redesigning.
 
 ## Productivity
 
 General workflow tools, not code-specific.
 
-* **[visual-ui-compare](skills/productivity/visual-ui-compare/SKILL.md)**: Turn a visual decision into a self-contained HTML page and open it in the browser: a side-by-side grid of variants with identical content, or a live preview with sliders when the choice is motion or a continuous range. Decide by eye, then patch the pick back into the code. Reach for it instead of an AskUserQuestion with 2+ visual options.
+* **[visual-ui-compare](plugins/tw/skills/visual-ui-compare/SKILL.md)**: Turn a visual decision into a self-contained HTML page and open it in the browser: a side-by-side grid of variants with identical content, or a live preview with sliders when the choice is motion or a continuous range. Decide by eye, then patch the pick back into the code. Reach for it instead of an AskUserQuestion with 2+ visual options.
 
 ## Drafts
 
 <details>
 <summary>5 skills in <code>tw-wip</code>, still being tried out</summary>
 
-* **[break-the-frame](skills/in-progress/break-the-frame/SKILL.md)**: Force unexpected angles on a strategy, product or career situation by inverting your concrete assets.
-* **[economics-first](skills/in-progress/economics-first/SKILL.md)**: Trace a technical choice to what it moves (revenue, retention, cost, risk) and let that pick the option.
-* **[edge-case-challenger](skills/in-progress/edge-case-challenger/SKILL.md)**: Pressure-test one settled assumption with a fixed set of probes.
-* **[nlq](skills/in-progress/nlq/SKILL.md)**: Find the question a reader asks right after each sentence, and answer it in the text.
-* **[rebuild-mental-model](skills/in-progress/rebuild-mental-model/SKILL.md)**: Replace a half-known mental model: predict, see where it breaks, rebuild it as a step-through page.
+* **[break-the-frame](plugins/tw-wip/skills/break-the-frame/SKILL.md)**: Force unexpected angles on a strategy, product or career situation by inverting your concrete assets.
+* **[economics-first](plugins/tw-wip/skills/economics-first/SKILL.md)**: Trace a technical choice to what it moves (revenue, retention, cost, risk) and let that pick the option.
+* **[edge-case-challenger](plugins/tw-wip/skills/edge-case-challenger/SKILL.md)**: Pressure-test one settled assumption with a fixed set of probes.
+* **[nlq](plugins/tw-wip/skills/nlq/SKILL.md)**: Find the question a reader asks right after each sentence, and answer it in the text.
+* **[rebuild-mental-model](plugins/tw-wip/skills/rebuild-mental-model/SKILL.md)**: Replace a half-known mental model: predict, see where it breaks, rebuild it as a step-through page.
 
 </details>
 

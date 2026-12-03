@@ -1,0 +1,17 @@
+{
+  "name": "tw",
+  "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews and visual decision pages.",
+  "author": {
+    "name": "Taewan Lim",
+    "url": "https://twlim.dev"
+  },
+  "homepage": "https://github.com/taewanu/skills",
+  "repository": "https://github.com/taewanu/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "html",
+    "ux-review",
+    "productivity"
+  ]
+}

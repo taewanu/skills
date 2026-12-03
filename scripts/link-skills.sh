@@ -2,18 +2,19 @@
 set -euo pipefail
 
 # Symlinks this repo's skills into the local harness skill directories:
-#   ~/.claude/skills : Claude Code, personal/ only, because the tw and tw-wip
-#                      plugins already deliver every shipped skill
+#   ~/.claude/skills : Claude Code, personal/ only, because the plugins under
+#                      plugins/ already deliver every shipped skill
 #   ~/.agents/skills : Codex and other Agent Skills-compatible harnesses, which
 #                      cannot install Claude Code plugins, so every skill
 # Symlinks rather than copies, so an edit here is live at once. Re-run after
 # adding, removing, moving, or renaming a skill: links into this repo that no
-# longer match a skill are removed. Skills under deprecated/ are never linked.
+# longer match a skill are removed.
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 
 link_into() {
-  local dest="$1" scope="$2"
+  local dest="$1"
+  shift
 
   # A $dest that is itself a symlink into this repo would make us write the
   # per-skill links back into the repo's own skills/ tree. Bail instead.
@@ -43,12 +44,12 @@ link_into() {
     ln -sfn "$src" "$target"
     wanted+=("$name")
     echo "linked $name -> $src ($dest)"
-  done < <(find "$scope" -name SKILL.md -not -path '*/deprecated/*' -print0)
+  done < <(find "$@" -name SKILL.md -print0)
 
   for link in "$dest"/*; do
     [ -L "$link" ] || continue
     case "$(readlink "$link")" in
-      "$REPO"/skills/*) ;;
+      "$REPO"/personal/*|"$REPO"/plugins/*|"$REPO"/skills/*) ;;
       *) continue ;;
     esac
     local name keep=""
@@ -63,5 +64,5 @@ link_into() {
   done
 }
 
-link_into "$HOME/.claude/skills" "$REPO/skills/personal"
-link_into "$HOME/.agents/skills" "$REPO/skills"
+link_into "$HOME/.claude/skills" "$REPO/personal"
+link_into "$HOME/.agents/skills" "$REPO/personal" "$REPO/plugins"

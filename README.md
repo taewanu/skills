@@ -53,3 +53,9 @@ General workflow tools, not code-specific.
 * **[rebuild-mental-model](skills/in-progress/rebuild-mental-model/SKILL.md)**: Replace a half-known mental model: predict, see where it breaks, rebuild it as a step-through page.
 
 </details>
+
+## Plugins
+
+Standalone plugins in the same marketplace, installed separately.
+
+* **[dambaek](plugins/dambaek/README.md)** (담백, clean): Strips filler from Claude Code's Korean replies: conclusion first, no ritual politeness, easy-to-reverse decisions taken by default, and questions only when needed, as choices to pick from. Install with `/plugin install dambaek@taewanu`. In claude.ai chat it never turns on by itself, because chat ignores plugin hooks.

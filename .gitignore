@@ -14,4 +14,4 @@ HANDOFF-*.md
 *.swp
 
 # Per-install skill configuration with local paths; each skill commits a template next to it
-skills/*/*/references/*.local.md
+personal/*/references/*.local.md

@@ -7,52 +7,15 @@
   "plugins": [
     {
       "name": "tw",
-      "source": "./",
-      "strict": false,
+      "source": "./plugins/tw",
       "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews and visual decision pages.",
-      "author": {
-        "name": "Taewan Lim",
-        "url": "https://twlim.dev"
-      },
-      "homepage": "https://github.com/taewanu/skills",
-      "repository": "https://github.com/taewanu/skills",
-      "license": "MIT",
-      "category": "productivity",
-      "keywords": [
-        "skills",
-        "html",
-        "ux-review",
-        "productivity"
-      ],
-      "skills": [
-        "./skills/engineering/step-back-as-user",
-        "./skills/productivity/visual-ui-compare"
-      ]
+      "category": "productivity"
     },
     {
       "name": "tw-wip",
-      "source": "./",
-      "strict": false,
+      "source": "./plugins/tw-wip",
       "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering reframing, economic trade-offs, assumption checks and writing clarity. Expect breaking changes.",
-      "author": {
-        "name": "Taewan Lim",
-        "url": "https://twlim.dev"
-      },
-      "homepage": "https://github.com/taewanu/skills",
-      "repository": "https://github.com/taewanu/skills",
-      "license": "MIT",
-      "category": "productivity",
-      "keywords": [
-        "skills",
-        "drafts"
-      ],
-      "skills": [
-        "./skills/in-progress/break-the-frame",
-        "./skills/in-progress/economics-first",
-        "./skills/in-progress/edge-case-challenger",
-        "./skills/in-progress/nlq",
-        "./skills/in-progress/rebuild-mental-model"
-      ]
+      "category": "productivity"
     },
     {
       "name": "dambaek",

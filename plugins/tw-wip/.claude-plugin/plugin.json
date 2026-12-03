@@ -1,0 +1,15 @@
+{
+  "name": "tw-wip",
+  "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering reframing, economic trade-offs, assumption checks and writing clarity. Expect breaking changes.",
+  "author": {
+    "name": "Taewan Lim",
+    "url": "https://twlim.dev"
+  },
+  "homepage": "https://github.com/taewanu/skills",
+  "repository": "https://github.com/taewanu/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "drafts"
+  ]
+}

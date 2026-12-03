@@ -38,6 +38,3 @@ ponytail(DietrichGebert/ponytail)과 같은 아키텍처: 규칙은 스킬 문�
 - `hooks/dambaek-subagent.js`: 서브에이전트에 규칙 전파
 - `skills/dambaek/SKILL.md`: 규칙 본문. 훅도 이 파일을 읽어 주입
 - `hooks/dambaek-runtime.js`: 훅 공용 함수(상태 파일 읽기·쓰기, 규칙 주입)
-
-**왜 "dambaek"인가?**
-당신은 이유를 정확히 안다.

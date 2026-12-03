@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "tw",
-      "source": "./",
+      "source": "./skills",
       "strict": false,
       "description": "tw, the third way: skills for not getting trapped in black and white. Taewan Lim's perspective-shifting reviews and visual decision pages.",
       "author": {
@@ -25,13 +25,13 @@
         "productivity"
       ],
       "skills": [
-        "./skills/engineering/step-back-as-user",
-        "./skills/productivity/visual-ui-compare"
+        "./engineering/step-back-as-user",
+        "./productivity/visual-ui-compare"
       ]
     },
     {
       "name": "tw-wip",
-      "source": "./",
+      "source": "./skills",
       "strict": false,
       "description": "tw, the third way, in draft: skills still being tried out before they move into tw, covering reframing, economic trade-offs, assumption checks and writing clarity. Expect breaking changes.",
       "author": {
@@ -47,11 +47,11 @@
         "drafts"
       ],
       "skills": [
-        "./skills/in-progress/break-the-frame",
-        "./skills/in-progress/economics-first",
-        "./skills/in-progress/edge-case-challenger",
-        "./skills/in-progress/nlq",
-        "./skills/in-progress/rebuild-mental-model"
+        "./in-progress/break-the-frame",
+        "./in-progress/economics-first",
+        "./in-progress/edge-case-challenger",
+        "./in-progress/nlq",
+        "./in-progress/rebuild-mental-model"
       ]
     },
     {

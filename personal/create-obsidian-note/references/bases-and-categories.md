@@ -1,6 +1,6 @@
 # Bases and categories
 
-This file is the mechanism: how Bases relate to folders, what each shared property means, and how to add to or build a category. Every concrete label it refers to (property display names, view names, the wording of the confidence scale) is the vault's own vocabulary and lives in `vault-map.md` under "Base house style". Read both; author from the template there.
+This file is the mechanism: how Bases relate to folders, what each shared property means, and how to add to or build a category. Every concrete label it refers to (property display names, view names, the wording of the confidence scale) is the vault's own vocabulary and lives in `vault-map.local.md` under "Base house style". Read both; author from the template there.
 
 ## How Bases work
 
@@ -24,7 +24,7 @@ The `.base` file itself lives in `Templates/Bases/<category>.base`.
 
 ## Adding a concept to an existing category
 
-Create one note per concept in `References/`, with this frontmatter. The tracked categories and their sub-types are listed in `vault-map.md`.
+Create one note per concept in `References/`, with this frontmatter. The tracked categories and their sub-types are listed in `vault-map.local.md`.
 
 ```yaml
 ---
@@ -37,8 +37,8 @@ aliases:
   - "<the term in the user's other study language>"
   - "<synonyms and abbreviations>"
 standard: true                    # false only for the user's own coinage
-source: <where it came from>      # a site name, or the on-the-job marker in vault-map.md
-confidence: 1                     # lowest rung of the scale in vault-map.md
+source: <where it came from>      # a site name, or the on-the-job marker in vault-map.local.md
+confidence: 1                     # lowest rung of the scale in vault-map.local.md
 url: https://...                  # source link if any
 ---
 
@@ -58,7 +58,7 @@ Four properties carry meaning across every category. Reuse them rather than inve
 
 ### The standard-term convention
 
-- **Title with the established term in the interview language.** Other-language names and synonyms go in `aliases` so every form resolves to one note. Study happens in one language and interviews in another, so the note has to answer to both; `vault-map.md` names which is which.
+- **Title with the established term in the language the concept is used in.** Other-language names and synonyms go in `aliases` so every form resolves to one note. When study and use happen in different languages, the note has to answer to both; the local `vault-map.local.md` names which is which.
 - **Verify the term is real vocabulary before titling with it.** A plausible-but-wrong name freezes a misunderstanding. "fail-silent" is a *good* fault-tolerance property (correct output or none), the opposite of the silent-data-loss bug it nearly labeled. WebSearch when unsure.
 - **A genuine coinage is fine, but mark it.** Set `standard: false` and say so in the body, and since the user authored it, consider `Notes/` over `References/`. Do not pass a coinage off as established vocabulary.
 
@@ -72,7 +72,7 @@ When a cluster of concepts has no home, build four pieces.
 
 1. **Concept notes** in `References/`, all sharing `categories: "[[<new category>]]"`.
 
-2. **The Base** at `Templates/Bases/<new category>.base`. Copy the house-style template in `vault-map.md` verbatim and substitute only the category name in the filter. Its view and formula names are what the rest of this skill assumes exist; renaming them breaks the session-note embed and the sub-type stubs below.
+2. **The Base** at `Templates/Bases/<new category>.base`. Copy the house-style template in `vault-map.local.md` verbatim and substitute only the category name in the filter. Its view and formula names are what the rest of this skill assumes exist; renaming them breaks the session-note embed and the sub-type stubs below.
 
 3. **The hub** at `Categories/<new category>.md`, the tiny embed shown above.
 
@@ -101,4 +101,4 @@ A `.base` file is YAML. Parse it after writing; a malformed filter fails silentl
 
 ## The missing second stage
 
-kepano's method compiles fragments upward: daily thoughts reviewed every few days, then monthly, then yearly. This vault has the capture stage but no periodic compaction. When it fits, suggest a weekly pass that reads recent session logs and promotes the worthwhile fragments into concept notes or interview stories. That is what makes the structure pay off instead of just growing.
+kepano's method compiles fragments upward: daily thoughts reviewed every few days, then monthly, then yearly. This vault has the capture stage but no periodic compaction. When it fits, suggest a weekly pass that reads recent session logs and promotes the worthwhile fragments into concept notes or essays. That is what makes the structure pay off instead of just growing.

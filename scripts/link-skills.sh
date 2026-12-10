@@ -1,14 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Symlinks this repo's skills into the local harness skill directories:
-#   ~/.claude/skills : Claude Code, personal/ only, because the plugins under
-#                      plugins/ already deliver every shipped skill
-#   ~/.agents/skills : Codex and other Agent Skills-compatible harnesses, which
-#                      cannot install Claude Code plugins, so every skill
-# Symlinks rather than copies, so an edit here is live at once. Re-run after
-# adding, removing, moving, or renaming a skill: links into this repo that no
-# longer match a skill are removed.
+# Symlinks this repo's personal/ skills into ~/.claude/skills (Claude Code) and
+# ~/.agents/skills (Codex and other Agent Skills harnesses). The skills under
+# plugins/ reach both through the taewanu marketplace; a link too would list
+# each one twice. Symlinks rather than copies, so an edit here is live at once.
+# Re-run after adding, removing, moving, or renaming a skill: links into this
+# repo that no longer match a skill are removed.
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 
@@ -65,4 +63,4 @@ link_into() {
 }
 
 link_into "$HOME/.claude/skills" "$REPO/personal"
-link_into "$HOME/.agents/skills" "$REPO/personal" "$REPO/plugins"
+link_into "$HOME/.agents/skills" "$REPO/personal"

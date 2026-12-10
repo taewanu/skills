@@ -15,15 +15,24 @@ These are the Claude Code skills I use for that effort: to step back, reframe, a
 /plugin install tw@taewanu
 ```
 
+**Codex and the ChatGPT desktop app:**
+
+```
+codex plugin marketplace add taewanu/skills
+codex plugin add tw@taewanu
+```
+
+Restart the ChatGPT app, then type `$` to pick a skill, such as **TW: Step Back As User**.
+
 **claude.ai** (also covers cloud sessions): add `taewanu/skills` at `claude.ai/customize/plugins`, then enable `tw`.
 
 For drafts, install `tw-wip` the same way; they may change without notice.
 
-Skills are called with the plugin prefix, such as `/tw:nlq`.
+Skills are called with the plugin prefix, such as `/tw-wip:nlq`.
 
-**Updates are off by default.** In Claude Code, run `/plugin`, open **Marketplaces**, select `taewanu`, and turn on auto-update. On claude.ai, turn on **Sync automatically** for the marketplace, or select **Check for updates**.
+**Updates are off by default.** In Claude Code, run `/plugin`, open **Marketplaces**, select `taewanu`, and turn on auto-update. On claude.ai, turn on **Sync automatically** for the marketplace, or select **Check for updates**. In Codex, run `codex plugin marketplace upgrade taewanu`.
 
-**To edit the skills:** clone the repo and run `scripts/link-skills.sh`. It links every skill into `~/.agents/skills` for Codex and other harnesses, but only `personal/` into `~/.claude/skills`, since Claude Code gets the rest from `tw` and `tw-wip`.
+**To edit the skills:** clone the repo and run `scripts/link-skills.sh`. It links only `personal/` into `~/.claude/skills` and `~/.agents/skills`, since Claude Code and Codex get the rest from the plugins.
 
 ## Get started
 

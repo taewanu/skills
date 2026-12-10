@@ -4,9 +4,9 @@ set -euo pipefail
 # Symlinks this repo's personal/ skills into ~/.claude/skills (Claude Code) and
 # ~/.agents/skills (Codex and other Agent Skills harnesses). The skills under
 # plugins/ reach both through the taewanu marketplace; a link too would list
-# each one twice. Symlinks rather than copies, so an edit here is live at once. Re-run after
-# adding, removing, moving, or renaming a skill: links into this repo that no
-# longer match a skill are removed.
+# each one twice. Symlinks rather than copies, so an edit here is live at once.
+# Re-run after adding, removing, moving, or renaming a skill: links into this
+# repo that no longer match a skill are removed.
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 

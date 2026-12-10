@@ -28,7 +28,7 @@ Restart the ChatGPT app, then type `$` to pick a skill, such as **TW: Step Back 
 
 For drafts, install `tw-wip` the same way; they may change without notice.
 
-Skills are called with the plugin prefix, such as `/tw:nlq`.
+Skills are called with the plugin prefix, such as `/tw-wip:nlq`.
 
 **Updates are off by default.** In Claude Code, run `/plugin`, open **Marketplaces**, select `taewanu`, and turn on auto-update. On claude.ai, turn on **Sync automatically** for the marketplace, or select **Check for updates**. In Codex, run `codex plugin marketplace upgrade taewanu`.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const { readMode, writeMode, emit } = require('./dambaek-runtime');
+const { readMode, writeMode, emit, RULES } = require('./dambaek-runtime');
 
 let input = '';
 process.stdin.on('data', (d) => (input += d));
@@ -18,14 +18,14 @@ process.stdin.on('end', () => {
       emit('UserPromptSubmit', 'DAMBAEK MODE OFF');
     } else {
       writeMode('on');
-      emit('UserPromptSubmit', 'DAMBAEK MODE ACTIVE');
+      emit('UserPromptSubmit', RULES);
     }
     return;
   }
 
   if (prompt === 'start dambaek') {
     writeMode('on');
-    emit('UserPromptSubmit', 'DAMBAEK MODE ACTIVE');
+    emit('UserPromptSubmit', RULES);
     return;
   }
 

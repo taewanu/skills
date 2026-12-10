@@ -15,6 +15,6 @@ The `plugin.json` files deliberately carry no `version`, so Claude Code versions
 
 A skill's `description` is the only part loaded into context every turn, and it is truncated at 1,536 characters. Keep it under ~700: enough for the trigger phrases (Korean and English) that drive auto-invocation, with the mechanics and rationale in the body instead.
 
-Run `scripts/link-skills.sh` after adding, removing, moving, or renaming a skill. It links only `personal/` into `~/.claude/skills`, because Claude Code loads every shipped skill from the `tw` and `tw-wip` plugins and a second copy would duplicate it; `~/.agents/skills` gets every skill, since other harnesses cannot install the plugins. Links into this repo that no longer match a skill are removed.
+Run `scripts/link-skills.sh` after adding, removing, moving, or renaming a skill. It links only `personal/` into `~/.claude/skills` and `~/.agents/skills`, because Claude Code and Codex load every shipped skill from the plugins in the `taewanu` marketplace and a second copy would list each skill twice. Links into this repo that no longer match a skill are removed.
 
 Skills that generate an HTML page should end with an export/action button (copy as JSON / prompt / markdown / values) that round-trips the user's interaction back into pasteable text, whenever the page involves interaction or a decision, so the user stays in the loop.

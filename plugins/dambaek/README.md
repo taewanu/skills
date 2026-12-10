@@ -23,8 +23,10 @@ Claude Code 안에서:
 
 | 명령 | 동작 |
 |------|------|
-| `/dambaek` | 활성화 |
-| `/dambaek off` | 비활성화 ("stop dambaek", "normal mode"도 동일) |
+| `/dambaek` | 활성화 (Codex: `$dambaek` 또는 "start dambaek") |
+| `/dambaek off` | 비활성화 (Codex: `$dambaek off`; "stop dambaek", "normal mode"도 동일) |
+
+Codex CLI는 모르는 슬래시 명령을 hook에 넘기지 않고 거부하므로, Codex에서는 `$` 형식이나 일반 문장으로 켜고 끈다.
 
 상태는 `~/.config/dambaek/mode`에 저장되고 세션을 넘어 유지된다.
 

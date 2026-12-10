@@ -11,7 +11,7 @@ process.stdin.on('end', () => {
       .toLowerCase();
   } catch {}
 
-  if (/^\/(dambaek:)?dambaek(\s|$)/.test(prompt)) {
+  if (/^[/$](dambaek:)?dambaek(\s|$)/.test(prompt)) {
     const arg = prompt.split(/\s+/)[1] || '';
     if (arg === 'off') {
       writeMode('off');
@@ -20,6 +20,12 @@ process.stdin.on('end', () => {
       writeMode('on');
       emit('UserPromptSubmit', 'DAMBAEK MODE ACTIVE');
     }
+    return;
+  }
+
+  if (prompt === 'start dambaek') {
+    writeMode('on');
+    emit('UserPromptSubmit', 'DAMBAEK MODE ACTIVE');
     return;
   }
 

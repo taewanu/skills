@@ -6,7 +6,7 @@ Claude Code 응답에서 기름기를 걷어내는 플러그인.
 
 - 의례어 없이 결론부터 말하는 한국어. 어미는 평소대로, 걷어내는 건 완충 표현뿐
 - 되돌리기 쉬운 결정은 묻지 않고 기본값으로 진행
-- 입력이 필요하면 열린 질문 대신 선택지 도구(Claude Code: AskUserQuestion, Codex: request_user_input)로 묻고, 유저는 클릭만 한다
+- 입력이 필요하면 열린 질문 대신 선택지 도구(Claude Code: AskUserQuestion, Codex Plan 모드: request_user_input)나 번호 선택지로 묻고, 유저는 클릭만 한다
 
 ## 설치
 
